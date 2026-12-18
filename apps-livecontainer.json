@@ -1,0 +1,58 @@
+{
+ "name": "iOS梦幻软件源",
+ "identifier": "com.lc.rjy.tutt",
+ "subtitle": "rjy.tutt.top 转换源（LiveContainer 兼容）",
+ "description": "由 rjy.tutt.top/appstore 转换而来；仅收录已解锁 .ipa 条目。",
+ "iconURL": "https://rjy.325827.xyz/uploads/1790131676619866662_B6CED587-FDCA-4EE3-936C-F0289B91FBA8.jpeg",
+ "headerURL": "",
+ "tintColor": "007aff",
+ "website": "https://rjy.325827.xyz",
+ "apps": [
+  {
+   "name": "WQ Files",
+   "bundleIdentifier": "com.lc.rjy.wq-files.97cbb0cd22",
+   "developerName": "iOS梦幻软件源",
+   "subtitle": "",
+   "localizedDescription": "",
+   "iconURL": "",
+   "tintColor": "007aff",
+   "versions": [
+    {
+     "version": "0.9.51",
+     "date": "2026-12-11T12:01:50Z",
+     "downloadURL": "https://wp.xkqy.cc/d/IOS%E6%A2%A6%E5%B9%BB%E8%BD%AF%E4%BB%B6%E6%BA%90%E5%A4%87%E7%94%A8/%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0/2026/12/2026.12.11/WQFiles_0.9.51.ipa?sign=WOl4HcaTlAsy5iWWDOcNjd-pkgYY-77tlsjJvQkkSZ8=:0",
+     "size": 3680502,
+     "localizedDescription": ""
+    }
+   ],
+   "version": "0.9.51",
+   "downloadURL": "https://wp.xkqy.cc/d/IOS%E6%A2%A6%E5%B9%BB%E8%BD%AF%E4%BB%B6%E6%BA%90%E5%A4%87%E7%94%A8/%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0/2026/12/2026.12.11/WQFiles_0.9.51.ipa?sign=WOl4HcaTlAsy5iWWDOcNjd-pkgYY-77tlsjJvQkkSZ8=:0",
+   "versionDate": "2026-12-11T12:01:50Z",
+   "versionDescription": "",
+   "size": 3680502
+  },
+  {
+   "name": "全能签",
+   "bundleIdentifier": "com.lc.rjy.app.0ef0a2012d",
+   "developerName": "iOS梦幻软件源",
+   "subtitle": "• 一款手机端的IPA签名注入测试工具。\\n支持签名时编辑包内文件\\n支持批量签",
+   "localizedDescription": "• 一款手机端的IPA签名注入测试工具。\\n支持签名时编辑包内文件\\n支持批量签名批量安装\\n支持注入以及移除注入动态库\\n支持预设签名配置\\n支持添加第三方软件源\\n支持iOS12以上系统签名安装。\\n\\nPS\\n不要老问为什么更新这么快!\\n全能签俗称BUG终结者。\\n\\n已安装全能签用户请前往全能签官网安装更新!\\n不支持使用全能签自己签名全能签覆盖！",
+   "iconURL": "http://rjy.325827.xyz/uploads/icons/%E5%85%A8%E8%83%BD%E7%AD%BE.png",
+   "tintColor": "007aff",
+   "versions": [
+    {
+     "version": "7.2.2",
+     "date": "2026-05-11T11:54:33Z",
+     "downloadURL": "https://sign.drnrt8.cn/sign/sign/IPA/%E5%85%A8%E8%83%BD%E7%AD%BE_7.7.2.ipa",
+     "size": 8388608,
+     "localizedDescription": "• 一款手机端的IPA签名注入测试工具。\\n支持签名时编辑包内文件\\n支持批量签名批量安装\\n支持注入以及移除注入动态库\\n支持预设签名配置\\n支持添加第三方软件源\\n支持iOS12以上系统签名安装。\\n\\nPS\\n不要老问为什么更新这么快!\\n全能签俗称BUG终结者。\\n\\n已安装全能签用户请前往全能签官网安装更新!\\n不支持使用全能签自己签名全能签覆盖！"
+    }
+   ],
+   "version": "7.2.2",
+   "downloadURL": "https://sign.drnrt8.cn/sign/sign/IPA/%E5%85%A8%E8%83%BD%E7%AD%BE_7.7.2.ipa",
+   "versionDate": "2026-05-11T11:54:33Z",
+   "versionDescription": "• 一款手机端的IPA签名注入测试工具。\\n支持签名时编辑包内文件\\n支持批量签名批量安装\\n支持注入以及移除注入动态库\\n支持预设签名配置\\n支持添加第三方软件源\\n支持iOS12以上系统签名安装。\\n\\nPS\\n不要老问为什么更新这么快!\\n全能签俗称BUG终结者。\\n\\n已安装全能签用户请前往全能签官网安装更新!\\n不支持使用全能签自己签名全能签覆盖！",
+   "size": 8388608
+  }
+ ]
+}
